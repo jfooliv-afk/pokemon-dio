@@ -1,0 +1,81 @@
+
+.pokemon-card {
+  border: 2px solid transparent;
+  border-radius: 12px;
+  padding: 14px;
+  background: #fff;
+  width: 220px;
+  height: 300px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
+  cursor: pointer;
+  outline: none;
+
+  &:hover {
+    transform: translateY(-6px) scale(1.02);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    background-color: #fbfbff;
+  }
+
+  &:focus {
+    box-shadow: 0 0 0 3px rgba(66,133,244,0.18);
+    transform: translateY(-4px);
+  }
+
+  .pokemon-img {
+    width: 140px;
+    height: 140px;
+    object-fit: contain;
+    margin-bottom: 12px;
+    background-color: #f8f8f8;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .pokemon-name {
+    text-transform: capitalize;
+    margin: 8px 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: #222;
+  }
+
+  .pokemon-info {
+    width: 100%;
+    text-align: left;
+    font-size: 14px;
+    color: #333;
+
+    div {
+      margin-bottom: 6px;
+    }
+
+    .capitalize {
+      text-transform: capitalize;
+    }
+  }
+
+  /* Temas por tipo - cores aplicadas */
+  &.grass { border-color: #78c850; background: #eaffea; }
+  &.fire { border-color: #f08030; background: #ffe9e0; }
+  &.water { border-color: #6890f0; background: #e8f0ff; }
+  &.electric { border-color: #f8d030; background: #fffbe0; }
+  &.psychic { border-color: #f85888; background: #ffe0ec; }
+  &.rock { border-color: #b8a038; background: #f5f2e0; }
+  &.ground { border-color: #e0c068; background: #fff7e0; }
+  &.bug { border-color: #a8b820; background: #f5ffe0; }
+  &.poison { border-color: #a040a0; background: #f9e0ff; }
+  &.ice { border-color: #98d8d8; background: #e0ffff; }
+  &.dragon { border-color: #7038f8; background: #f0e8ff; }
+  &.dark { border-color: #705848; background: #f2f0ed; }
+  &.steel { border-color: #b8b8d0; background: #f0f0ff; }
+  &.fairy { border-color: #ee99ac; background: #ffe0f0; }
+  &.fighting { border-color: #c03028; background: #ffe8e8; }
+  &.ghost { border-color: #705898; background: #f0e8ff; }
+  &.flying { border-color: #a890f0; background: #f5f5ff; }
+}
